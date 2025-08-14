@@ -36,7 +36,7 @@ The game uses a comprehensive word database (Collins Scrabble Words 2019) to val
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone git@github.com:tplaner/words4kids.git
    cd words4kids
    ```
 
